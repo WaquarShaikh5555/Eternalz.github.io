@@ -7,7 +7,8 @@ A personal portfolio built with static HTML, CSS, and vanilla JavaScript. No fra
 
 ## Site contents
 
-- `index.html` — hero, About, Skills, Projects, Experience, Contact, and footer.
+- `index.html` — hero, About, Skills, Experience, Contact, and footer.
+- `projects/index.html` — the standalone Projects page, including Shaikh's for Android and Eternalz World Migrator.
 - `css/style.css` — the portfolio design tokens, responsive layout, and component styling.
 - `css/redirect.css` — shared styling for the four Android release redirect routes.
 - `js/theme-init.js` and `js/main.js` — theme, navigation, scroll behavior, form validation, and small interactions.
@@ -21,7 +22,7 @@ A personal portfolio built with static HTML, CSS, and vanilla JavaScript. No fra
 
 - **About** tells Waquar's story, including the path from Minecraft servers and plugins to bots, websites, automation, and AI-assisted development. It also explains what the name Eternalz means, without presenting it as an existing company.
 - **Skills** covers AI and automation, web and frontend work, and configuration and setup.
-- **Projects** features Shaikh's for Android. The download points to GitHub's latest-release URL, and the page describes Focus Mode as it is described in the release.
+- **Projects** lives at `/projects/` and features Shaikh's for Android plus Eternalz World Migrator, which helps retain local player data when moving a Minecraft Bedrock single-player world to a dedicated server. The Android download points to GitHub's latest-release URL, and the page describes Focus Mode as it is described in the release.
 - **Experience** describes the learning path through personal projects. It does not claim employers, qualifications, or job titles.
 - **Contact** lists the two supplied email addresses, Instagram, GitHub, and Discord. The message form validates the fields and opens a prefilled draft in the visitor's email app; it does not silently send or store messages.
 - The site does not publish Waquar's age.
@@ -55,7 +56,7 @@ For Netlify or Cloudflare Pages, publish the repository root without a build com
 - Navigation supports keyboard use, Escape to close, and reduced-motion preferences. The mobile menu preserves the page's scroll position when it opens and closes.
 - If JavaScript is disabled, the page content remains visible and the form retains its native `mailto:` fallback.
 - Motion is limited to a short hero entrance, small state feedback, and the mobile menu transition; repeated scroll reveals, pointer tracking, magnetic movement, and parallax are intentionally absent.
-- `python3 tests/check_content_lock.py` verifies the exact source-order text/accessibility/SEO baseline across the home page and four release routes.
+- `python3 tests/check_content_lock.py` verifies the exact source-order text/accessibility/SEO baseline across the home page, projects page, and release routes.
 
 ## Design system — Sculptural folio
 

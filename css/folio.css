@@ -397,3 +397,66 @@
   .await__line { margin-bottom: 1.5rem; }
   .contact-form { margin-top: 1.5rem; }
 }
+
+/* Keep the separate Projects page open and easy to scan. */
+.section--projects { background: var(--paper); }
+.section--projects .section__head {
+  grid-template-columns: 1fr;
+  row-gap: .65rem;
+  margin-bottom: clamp(2rem,4vw,3.5rem);
+}
+.section--projects .section__label,
+.section--projects .section__title,
+.section--projects .section__intro { grid-column: 1; }
+.section--projects .section__label { grid-row: 1; }
+.section--projects .section__title { grid-row: 2; max-width: none; font-size: clamp(3.7rem,7vw,6.5rem); }
+.section--projects .section__intro { grid-row: 3; max-width: 50ch; }
+.project-migrator {
+  display: grid;
+  grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr);
+  gap: 1rem clamp(1.5rem,5vw,5rem);
+  align-items: center;
+  margin-bottom: clamp(2.5rem,5vw,4.5rem);
+  padding-block: clamp(1.5rem,3vw,2.5rem);
+  border-block: 1px solid var(--line-strong);
+}
+.project-migrator__kicker { margin-bottom: .55rem; color: var(--blue); font: 500 .7rem/1.5 var(--font-mono); }
+.project-migrator__title { max-width: 10ch; font: 600 clamp(2.8rem,5vw,4.8rem)/.9 var(--font-display); letter-spacing: -.02em; }
+.project-migrator__body { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 1rem 1.4rem; align-items: end; }
+.project-migrator__description { max-width: 48ch; color: var(--muted); font-size: .94rem; }
+.project-migrator .btn { white-space: nowrap; }
+/* The Android feature art is decorative; its full description and actions remain below. */
+.section--projects .feature__visual { display: none; }
+.section--projects .feature__body {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: .75rem clamp(1.5rem,5vw,5rem);
+  padding-top: clamp(1.5rem,3vw,2.5rem);
+  border-top: 1px solid var(--line-strong);
+}
+.section--projects .feature__kicker { grid-column: 1 / -1; grid-row: auto; }
+.section--projects .feature__title { grid-column: 1 / -1; grid-row: auto; font-size: clamp(3.8rem,7vw,6rem); }
+.section--projects .feature__lead { grid-column: 1; grid-row: auto; }
+.section--projects .feature__highlight { grid-column: 2; grid-row: auto; align-self: start; margin: 0; }
+.section--projects .feature__meta { grid-column: 1; grid-row: auto; margin-top: .3rem; }
+.section--projects .feature__actions { grid-column: 2; grid-row: auto; align-self: end; margin-top: .3rem; }
+.section--projects .feature__links { grid-column: 1 / -1; grid-row: auto; margin-top: .35rem; }
+@media (max-width: 800px) {
+  .project-migrator { grid-template-columns: 1fr; gap: 1rem; }
+  .project-migrator__title { max-width: 14ch; }
+  .project-migrator__body { grid-template-columns: minmax(0,1fr) auto; }
+  .section--projects .feature__body { display: flex; gap: .75rem; }
+  .section--projects .feature__title { font-size: clamp(3.8rem,11vw,5.5rem); }
+  .section--projects .feature__highlight { margin-top: .5rem; }
+  .section--projects .feature__meta { margin-top: .5rem; }
+  .section--projects .feature__actions { margin-top: .5rem; }
+}
+@media (max-width: 599px) {
+  .section--projects .section__title { font-size: clamp(3.6rem,15vw,5rem); }
+  .project-migrator { margin-bottom: 2.5rem; }
+  .project-migrator__body { grid-template-columns: 1fr; gap: .9rem; }
+  .project-migrator .btn { justify-self: start; }
+  .section--projects .feature__title { font-size: clamp(3.7rem,16vw,5.2rem); }
+  .section--projects .feature__actions { flex-direction: column; align-items: stretch; }
+  .section--projects .feature__actions .btn { width: 100%; }
+}

@@ -2,7 +2,7 @@
 
 ## Direction
 
-This version keeps the palette the user liked and replaces the prior page format. The portfolio is composed as a personal folio: an image-led opening poster, long editorial story bands, an uneven skill triptych, a full-width Android project stage, a four-part experience route, and a broad contact desk. It is not an agency or SaaS template. Existing copy, order, project facts, routes, links, forms, and behavior remain locked.
+This version keeps the palette the user liked and composes the homepage as a personal folio: an image-led opening poster, long editorial story bands, an uneven skill triptych, a four-part experience route, and a broad contact desk. Projects live on a dedicated `/projects/` page with the same personal folio identity and palette. It is not an agency or SaaS template. Existing copy, project facts, routes, links, forms, and behavior remain locked apart from the requested Projects relocation and addition.
 
 ## Palette — retained
 
@@ -31,7 +31,7 @@ Dark mode keeps the same relationships with deeper green-black surfaces and pale
 - The opening is a full-height poster: the existing name runs as one line across the lower part of an abstract sculpture, with the original introduction, links, and facts set into a lower information rail.
 - About is an open sequence of full-width reading bands, not a chapter timeline. The existing quick facts become one horizontal facts strip. Gaming and Eternalz each get a distinct full-bleed ground.
 - Skills become an asymmetric triptych while keeping the three original native, initially open `<details>` disclosures.
-- The project mockup becomes a full-width stage; project description, Focus Mode explanation, metadata, actions, and links form a separate information spread below it.
+- `/projects/` uses a compact editorial listing: Eternalz World Migrator is a simple project entry, followed by Shaikh's Android release information, Focus Mode details, metadata, and download links.
 - Experience is a four-column progression that stacks on smaller screens.
 - Contact changes from a side-by-side pair into a full-width contact strip followed by a two-column form; the existing mail-draft validation and copy controls stay intact.
 - Existing decorative section numbers remain visually hidden; the page does not use the rejected 01–05 section pattern.
@@ -39,4 +39,4 @@ Dark mode keeps the same relationships with deeper green-black surfaces and pale
 
 ## Invariants
 
-No age display, LinkedIn link, new facts, replacement wording, or new project claims. Keep the current GitHub profile URL, all existing routes and project links, all interaction behavior, and the plain “Built with HTML…” footer wording. `tests/content-lock.json` is the authority for text and content order across the home page and four release routes; run `python3 tests/check_content_lock.py` after edits.
+No age display, LinkedIn link, or unapproved new facts or project claims. Keep the current GitHub profile URL, all existing routes and project links, all interaction behavior, and the plain “Built with HTML…” footer wording. `tests/content-lock.json` is the authority for text and content order across the home page, Projects page, and release routes; run `python3 tests/check_content_lock.py` after edits.
