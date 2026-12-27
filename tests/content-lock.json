@@ -797,226 +797,6 @@
       "kind": "attribute",
       "tag": "section",
       "name": "aria-labelledby",
-      "value": "projects-title"
-    },
-    {
-      "kind": "attribute",
-      "tag": "span",
-      "name": "aria-hidden",
-      "value": "true"
-    },
-    {
-      "kind": "text",
-      "value": "03"
-    },
-    {
-      "kind": "text",
-      "value": "03"
-    },
-    {
-      "kind": "text",
-      "value": "Projects"
-    },
-    {
-      "kind": "text",
-      "value": "New"
-    },
-    {
-      "kind": "text",
-      "value": "Selected work"
-    },
-    {
-      "kind": "text",
-      "value": "First one is live —"
-    },
-    {
-      "kind": "text",
-      "value": "Shaikh's"
-    },
-    {
-      "kind": "text",
-      "value": "for Android, with Focus Mode that keeps messages open while Reels and Shorts stay closed. Every download pulls the latest release straight from GitHub."
-    },
-    {
-      "kind": "attribute",
-      "tag": "span",
-      "name": "aria-hidden",
-      "value": "true"
-    },
-    {
-      "kind": "attribute",
-      "tag": "div",
-      "name": "aria-hidden",
-      "value": "true"
-    },
-    {
-      "kind": "text",
-      "value": "Shaikh's · Android"
-    },
-    {
-      "kind": "text",
-      "value": "Focus Mode"
-    },
-    {
-      "kind": "text",
-      "value": "Reels & Shorts stay closed."
-    },
-    {
-      "kind": "text",
-      "value": "Messages keep working."
-    },
-    {
-      "kind": "text",
-      "value": "Focus Mode"
-    },
-    {
-      "kind": "text",
-      "value": "ON"
-    },
-    {
-      "kind": "text",
-      "value": "shaikhs.apk"
-    },
-    {
-      "kind": "text",
-      "value": "~53 MB"
-    },
-    {
-      "kind": "text",
-      "value": "Built from the latest commit — auto-updates on every release"
-    },
-    {
-      "kind": "text",
-      "value": "Featured"
-    },
-    {
-      "kind": "text",
-      "value": "Android · APK · Latest"
-    },
-    {
-      "kind": "text",
-      "value": "Shaikh's"
-    },
-    {
-      "kind": "text",
-      "value": "Shaikh's for Android"
-    },
-    {
-      "kind": "text",
-      "value": "— download"
-    },
-    {
-      "kind": "text",
-      "value": "shaikhs.apk"
-    },
-    {
-      "kind": "text",
-      "value": "and open it on your phone. If Android asks, allow installing from this source. Built from the latest commit on the"
-    },
-    {
-      "kind": "text",
-      "value": "apk"
-    },
-    {
-      "kind": "text",
-      "value": "branch."
-    },
-    {
-      "kind": "text",
-      "value": "Focus Mode is here"
-    },
-    {
-      "kind": "text",
-      "value": "Open the app → the Focus Mode card on the home screen → switch it on → allow Focus Mode in Settings → Accessibility. Then Reels, Shorts and the rest stay closed while messages keep working."
-    },
-    {
-      "kind": "text",
-      "value": "Release"
-    },
-    {
-      "kind": "text",
-      "value": "apk — 23 Oct 2026"
-    },
-    {
-      "kind": "text",
-      "value": "File"
-    },
-    {
-      "kind": "text",
-      "value": "shaikhs.apk · 53 MB"
-    },
-    {
-      "kind": "text",
-      "value": "Source"
-    },
-    {
-      "kind": "text",
-      "value": "github.com/WaquarShaikh5555/Mee6"
-    },
-    {
-      "kind": "text",
-      "value": "Download APK"
-    },
-    {
-      "kind": "attribute",
-      "tag": "svg",
-      "name": "aria-hidden",
-      "value": "true"
-    },
-    {
-      "kind": "text",
-      "value": "View on GitHub"
-    },
-    {
-      "kind": "attribute",
-      "tag": "svg",
-      "name": "aria-hidden",
-      "value": "true"
-    },
-    {
-      "kind": "text",
-      "value": "Short link:"
-    },
-    {
-      "kind": "text",
-      "value": "eternalz.me/download"
-    },
-    {
-      "kind": "text",
-      "value": "· always the latest"
-    },
-    {
-      "kind": "text",
-      "value": "Also:"
-    },
-    {
-      "kind": "text",
-      "value": "eternalz.me/apk"
-    },
-    {
-      "kind": "text",
-      "value": "·"
-    },
-    {
-      "kind": "text",
-      "value": "eternalz.me/shaikhs"
-    },
-    {
-      "kind": "text",
-      "value": "All three are tiny redirect pages on this site — they send you to"
-    },
-    {
-      "kind": "text",
-      "value": "github.com/…/latest/download/shaikhs.apk"
-    },
-    {
-      "kind": "text",
-      "value": "so you never get a stale copy."
-    },
-    {
-      "kind": "attribute",
-      "tag": "section",
-      "name": "aria-labelledby",
       "value": "experience-title"
     },
     {
@@ -1994,6 +1774,561 @@
     {
       "kind": "text",
       "value": "Mee6 on GitHub"
+    }
+  ],
+  "/projects/": [
+    {
+      "kind": "text",
+      "value": "Projects — Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "description",
+      "value": "Projects by Waquar Shaikh, including Shaikh's for Android and Eternalz World Migrator for Minecraft Bedrock worlds."
+    },
+    {
+      "kind": "meta",
+      "name": "author",
+      "value": "Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "og:site_name",
+      "value": "Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "og:title",
+      "value": "Projects — Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "og:description",
+      "value": "Shaikh's for Android and Eternalz World Migrator for Minecraft Bedrock worlds."
+    },
+    {
+      "kind": "meta",
+      "name": "og:image:alt",
+      "value": "Projects by Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "twitter:card",
+      "value": "summary_large_image"
+    },
+    {
+      "kind": "meta",
+      "name": "twitter:title",
+      "value": "Projects — Waquar Shaikh"
+    },
+    {
+      "kind": "meta",
+      "name": "twitter:description",
+      "value": "Shaikh's for Android and Eternalz World Migrator for Minecraft Bedrock worlds."
+    },
+    {
+      "kind": "text",
+      "value": "Skip to main content"
+    },
+    {
+      "kind": "attribute",
+      "tag": "div",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "div",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "aria-label",
+      "value": "Waquar Shaikh — back to top"
+    },
+    {
+      "kind": "attribute",
+      "tag": "span",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "Waquar Shaikh"
+    },
+    {
+      "kind": "attribute",
+      "tag": "nav",
+      "name": "aria-label",
+      "value": "Primary"
+    },
+    {
+      "kind": "attribute",
+      "tag": "span",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "data-label",
+      "value": "About"
+    },
+    {
+      "kind": "text",
+      "value": "About"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "data-label",
+      "value": "Skills"
+    },
+    {
+      "kind": "text",
+      "value": "Skills"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "data-label",
+      "value": "Projects"
+    },
+    {
+      "kind": "text",
+      "value": "Projects"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "data-label",
+      "value": "Experience"
+    },
+    {
+      "kind": "text",
+      "value": "Experience"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "data-label",
+      "value": "Contact"
+    },
+    {
+      "kind": "text",
+      "value": "Contact"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-label",
+      "value": "Switch to dark theme"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-pressed",
+      "value": "false"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-expanded",
+      "value": "false"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-controls",
+      "value": "site-nav"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-label",
+      "value": "Open navigation menu"
+    },
+    {
+      "kind": "attribute",
+      "tag": "span",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "section",
+      "name": "aria-labelledby",
+      "value": "projects-title"
+    },
+    {
+      "kind": "text",
+      "value": "Projects"
+    },
+    {
+      "kind": "text",
+      "value": "Selected work"
+    },
+    {
+      "kind": "text",
+      "value": "A small selection of projects across Android and Minecraft Bedrock."
+    },
+    {
+      "kind": "attribute",
+      "tag": "span",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "article",
+      "name": "aria-labelledby",
+      "value": "migrator-title"
+    },
+    {
+      "kind": "text",
+      "value": "Minecraft Bedrock"
+    },
+    {
+      "kind": "text",
+      "value": "Eternalz World Migrator"
+    },
+    {
+      "kind": "text",
+      "value": "Helps keep local players’ data — including their items, position, and other player data — when moving a Minecraft Bedrock single-player world to a Bedrock Dedicated Server."
+    },
+    {
+      "kind": "text",
+      "value": "View on GitHub"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "div",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "Shaikh's · Android"
+    },
+    {
+      "kind": "text",
+      "value": "Focus Mode"
+    },
+    {
+      "kind": "text",
+      "value": "Reels & Shorts stay closed."
+    },
+    {
+      "kind": "text",
+      "value": "Messages keep working."
+    },
+    {
+      "kind": "text",
+      "value": "Focus Mode"
+    },
+    {
+      "kind": "text",
+      "value": "ON"
+    },
+    {
+      "kind": "text",
+      "value": "shaikhs.apk"
+    },
+    {
+      "kind": "text",
+      "value": "~53 MB"
+    },
+    {
+      "kind": "text",
+      "value": "Built from the latest commit — auto-updates on every release"
+    },
+    {
+      "kind": "text",
+      "value": "Featured"
+    },
+    {
+      "kind": "text",
+      "value": "Android · APK · Latest"
+    },
+    {
+      "kind": "text",
+      "value": "Shaikh's"
+    },
+    {
+      "kind": "text",
+      "value": "Shaikh's for Android"
+    },
+    {
+      "kind": "text",
+      "value": "— download"
+    },
+    {
+      "kind": "text",
+      "value": "shaikhs.apk"
+    },
+    {
+      "kind": "text",
+      "value": "and open it on your phone. If Android asks, allow installing from this source. Built from the latest commit on the"
+    },
+    {
+      "kind": "text",
+      "value": "apk"
+    },
+    {
+      "kind": "text",
+      "value": "branch."
+    },
+    {
+      "kind": "text",
+      "value": "Focus Mode is here"
+    },
+    {
+      "kind": "text",
+      "value": "Open the app → the Focus Mode card on the home screen → switch it on → allow Focus Mode in Settings → Accessibility. Then Reels, Shorts and the rest stay closed while messages keep working."
+    },
+    {
+      "kind": "text",
+      "value": "Release"
+    },
+    {
+      "kind": "text",
+      "value": "apk — 23 Oct 2026"
+    },
+    {
+      "kind": "text",
+      "value": "File"
+    },
+    {
+      "kind": "text",
+      "value": "shaikhs.apk · 53 MB"
+    },
+    {
+      "kind": "text",
+      "value": "Source"
+    },
+    {
+      "kind": "text",
+      "value": "github.com/WaquarShaikh5555/Mee6"
+    },
+    {
+      "kind": "text",
+      "value": "Download APK"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "View on GitHub"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "Short link:"
+    },
+    {
+      "kind": "text",
+      "value": "eternalz.me/download"
+    },
+    {
+      "kind": "text",
+      "value": "· always the latest"
+    },
+    {
+      "kind": "text",
+      "value": "Also:"
+    },
+    {
+      "kind": "text",
+      "value": "eternalz.me/apk"
+    },
+    {
+      "kind": "text",
+      "value": "·"
+    },
+    {
+      "kind": "text",
+      "value": "eternalz.me/shaikhs"
+    },
+    {
+      "kind": "text",
+      "value": "All three are tiny redirect pages on this site — they send you to"
+    },
+    {
+      "kind": "text",
+      "value": "github.com/…/latest/download/shaikhs.apk"
+    },
+    {
+      "kind": "text",
+      "value": "so you never get a stale copy."
+    },
+    {
+      "kind": "text",
+      "value": "Elsewhere, or right here"
+    },
+    {
+      "kind": "text",
+      "value": "Lets Connect!"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "waquarsk1@gmail.com"
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "aria-label",
+      "value": "Waquar Shaikh — back to top"
+    },
+    {
+      "kind": "attribute",
+      "tag": "span",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "text",
+      "value": "Waquar Shaikh"
+    },
+    {
+      "kind": "attribute",
+      "tag": "nav",
+      "name": "aria-label",
+      "value": "Footer"
+    },
+    {
+      "kind": "text",
+      "value": "About"
+    },
+    {
+      "kind": "text",
+      "value": "Skills"
+    },
+    {
+      "kind": "text",
+      "value": "Projects"
+    },
+    {
+      "kind": "text",
+      "value": "Experience"
+    },
+    {
+      "kind": "text",
+      "value": "Contact"
+    },
+    {
+      "kind": "attribute",
+      "tag": "ul",
+      "name": "aria-label",
+      "value": "Social profiles"
+    },
+    {
+      "kind": "text",
+      "value": "Instagram"
+    },
+    {
+      "kind": "text",
+      "value": "GitHub"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "data-copy",
+      "value": "waquar5555"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "data-copy-label",
+      "value": "Discord username"
+    },
+    {
+      "kind": "attribute",
+      "tag": "button",
+      "name": "aria-label",
+      "value": "Copy Discord username"
+    },
+    {
+      "kind": "text",
+      "value": "Discord"
+    },
+    {
+      "kind": "text",
+      "value": "Email"
+    },
+    {
+      "kind": "attribute",
+      "tag": "p",
+      "name": "aria-live",
+      "value": "polite"
+    },
+    {
+      "kind": "text",
+      "value": "©"
+    },
+    {
+      "kind": "text",
+      "value": "2026"
+    },
+    {
+      "kind": "text",
+      "value": "Waquar Shaikh. All rights reserved."
+    },
+    {
+      "kind": "text",
+      "value": "Built with HTML, CSS & JavaScript."
+    },
+    {
+      "kind": "attribute",
+      "tag": "a",
+      "name": "aria-label",
+      "value": "Back to top"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
+    },
+    {
+      "kind": "attribute",
+      "tag": "svg",
+      "name": "aria-hidden",
+      "value": "true"
     }
   ]
 }

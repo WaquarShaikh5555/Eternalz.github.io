@@ -14,6 +14,7 @@ ROUTES = {
     "/download": "download/index.html",
     "/shaikhs": "shaikhs/index.html",
     "/projects/shaikhs": "projects/shaikhs/index.html",
+    "/projects/": "projects/index.html",
 }
 TEXT_ATTRIBUTES = {
     "aria-label",
