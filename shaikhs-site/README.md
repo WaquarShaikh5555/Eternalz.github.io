@@ -28,7 +28,7 @@ Open `http://localhost:8001`. Nested pages are directories with `index.html`, so
 
 The main site is served from GitHub Pages and owns the root `CNAME` (`eternalz.me`). This folder is a separate static Vercel project root, so the app subdomain can deploy independently without changing the portfolio's DNS or its existing `/shaikhs` redirect.
 
-For Vercel, connect this repository, set the project root directory to `shaikhs-site`, use the **Other** framework preset with no build/install command, and attach `shaikhs.eternalz.me`. `vercel.json` supplies response security headers.
+For Vercel, connect this repository, set the project root directory to `shaikhs-site`, use the **Vite** framework preset, and attach `shaikhs.eternalz.me`. The `npm run build` command emits the nine HTML entry pages and copies the crawl files into `dist/`; `vercel.json` supplies response security headers.
 
 The site has not been deployed and no DNS changes have been made. Once the separate Vercel project is attached to the exact subdomain, use the DNS record Vercel shows for `shaikhs.eternalz.me` at the current DNS provider. Do not replace the root-domain records used by `eternalz.me`.
 
