@@ -30,7 +30,7 @@ The main site is served from GitHub Pages and owns the root `CNAME` (`eternalz.m
 
 For Vercel, connect this repository, set the project root directory to `shaikhs-site`, use the **Vite** framework preset, and attach `shaikhs.eternalz.me`. The `npm run build` command emits the nine HTML entry pages and copies the crawl files into `dist/`; `vercel.json` supplies response security headers.
 
-The site has not been deployed and no DNS changes have been made. Once the separate Vercel project is attached to the exact subdomain, use the DNS record Vercel shows for `shaikhs.eternalz.me` at the current DNS provider. Do not replace the root-domain records used by `eternalz.me`.
+The Vercel project is deployed and `shaikhs.eternalz.me` is attached to it. Vercel reports the external DNS as misconfigured; the domain currently uses Namecheap nameservers. Add a CNAME record there with host `shaikhs` and Vercel's current recommended target `be17e38d9a382d49.vercel-dns-017.com.` (or use the exact current value shown in the Vercel domain panel). Do not replace the root-domain records used by `eternalz.me`. The custom domain will resolve after that record propagates.
 
 ## Product information
 
