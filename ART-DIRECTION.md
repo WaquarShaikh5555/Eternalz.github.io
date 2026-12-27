@@ -31,7 +31,7 @@ Dark mode keeps the same relationships with deeper green-black surfaces and pale
 - The opening is a full-height poster: the existing name runs as one line across the lower part of an abstract sculpture, with the original introduction, links, and facts set into a lower information rail.
 - About is an open sequence of full-width reading bands, not a chapter timeline. The existing quick facts become one horizontal facts strip. Gaming and Eternalz each get a distinct full-bleed ground.
 - Skills become an asymmetric triptych while keeping the three original native, initially open `<details>` disclosures.
-- `/projects/` uses a compact editorial listing: Eternalz World Migrator is a simple project entry, followed by Shaikh's Android release information, Focus Mode details, metadata, and download links.
+- `/projects/` presents Eternalz World Migrator and Shaikh's as peer showcase cards, with concise project summaries, visible actions, and Shaikh's release details kept within its own card.
 - Experience is a four-column progression that stacks on smaller screens.
 - Contact changes from a side-by-side pair into a full-width contact strip followed by a two-column form; the existing mail-draft validation and copy controls stay intact.
 - Existing decorative section numbers remain visually hidden; the page does not use the rejected 01–05 section pattern.

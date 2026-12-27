@@ -2000,7 +2000,7 @@
     },
     {
       "kind": "text",
-      "value": "Minecraft Bedrock"
+      "value": "Minecraft Bedrock · Utility"
     },
     {
       "kind": "text",
@@ -2008,7 +2008,25 @@
     },
     {
       "kind": "text",
-      "value": "Helps keep local players’ data — including their items, position, and other player data — when moving a Minecraft Bedrock single-player world to a Bedrock Dedicated Server."
+      "value": "Helps preserve local players’ items, position, and other player data when exporting a locally played Minecraft Bedrock world for a Bedrock Dedicated Server."
+    },
+    {
+      "kind": "attribute",
+      "tag": "ul",
+      "name": "aria-label",
+      "value": "Player data"
+    },
+    {
+      "kind": "text",
+      "value": "Items"
+    },
+    {
+      "kind": "text",
+      "value": "Position"
+    },
+    {
+      "kind": "text",
+      "value": "Player data"
     },
     {
       "kind": "text",
@@ -2022,53 +2040,13 @@
     },
     {
       "kind": "attribute",
-      "tag": "div",
-      "name": "aria-hidden",
-      "value": "true"
+      "tag": "article",
+      "name": "aria-labelledby",
+      "value": "shaikhs-title"
     },
     {
       "kind": "text",
-      "value": "Shaikh's · Android"
-    },
-    {
-      "kind": "text",
-      "value": "Focus Mode"
-    },
-    {
-      "kind": "text",
-      "value": "Reels & Shorts stay closed."
-    },
-    {
-      "kind": "text",
-      "value": "Messages keep working."
-    },
-    {
-      "kind": "text",
-      "value": "Focus Mode"
-    },
-    {
-      "kind": "text",
-      "value": "ON"
-    },
-    {
-      "kind": "text",
-      "value": "shaikhs.apk"
-    },
-    {
-      "kind": "text",
-      "value": "~53 MB"
-    },
-    {
-      "kind": "text",
-      "value": "Built from the latest commit — auto-updates on every release"
-    },
-    {
-      "kind": "text",
-      "value": "Featured"
-    },
-    {
-      "kind": "text",
-      "value": "Android · APK · Latest"
+      "value": "Android · App"
     },
     {
       "kind": "text",
@@ -2076,11 +2054,7 @@
     },
     {
       "kind": "text",
-      "value": "Shaikh's for Android"
-    },
-    {
-      "kind": "text",
-      "value": "— download"
+      "value": "Shaikh's for Android — download"
     },
     {
       "kind": "text",
@@ -2128,7 +2102,7 @@
     },
     {
       "kind": "text",
-      "value": "github.com/WaquarShaikh5555/Mee6"
+      "value": "GitHub repository"
     },
     {
       "kind": "text",
@@ -2142,7 +2116,7 @@
     },
     {
       "kind": "text",
-      "value": "View on GitHub"
+      "value": "View release"
     },
     {
       "kind": "attribute",
