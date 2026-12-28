@@ -8,7 +8,7 @@ A standalone static site for `shaikhs.eternalz.me`, designed independently from 
 - `/focus/` — Focus Mode coverage and behavior
 - `/pdf-arena/` — the 21 PDF tools and free/Pro access notes
 - `/download/` — Full/Lite editions and APK links
-- `/install/` — recommended Shizuku-based Android install steps
+- `/install/` — direct Android APK installation steps; Shizuku is optional troubleshooting only
 - `/accessibility/` — enabling or revoking Focus Mode's Android service
 - `/privacy/` — data practices overview and link to the full policy
 - `/terms/` — terms overview and link to the full terms
